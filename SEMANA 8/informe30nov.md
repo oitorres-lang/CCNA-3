@@ -1,7 +1,8 @@
-# INFORME 30 DE NOVIEMBRE
-para escribir este texto puse **este texto en negrita** para separar lo mas importante
+# Ataque de denegación de servicio: Amplificación y Reflexión
 
-- primero 
-- segundo 
+## Objetivo 
+Los ataques DDoS de Amplificación y Reflexión tienen como objetivo principal el impacto directo sobre la disponibilidad de una red o sistema, significa que el atacante no busca robar datos ni espiar, sino destruir, degradar o interrumpir operaciones.                             
 
-![alt text](imagenes/image.png)
+## Amplificación 
+La amplificación 
+
